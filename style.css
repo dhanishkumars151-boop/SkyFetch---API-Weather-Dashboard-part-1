@@ -1,0 +1,37 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background: linear-gradient(135deg,#6a11cb,#2575fc);
+    color:white;
+}
+
+.container{
+    text-align:center;
+}
+
+.weather-card{
+    background:rgba(255,255,255,0.15);
+    padding:30px;
+    border-radius:15px;
+    backdrop-filter: blur(10px);
+}
+
+.weather-card img{
+    width:100px;
+}
+
+#temp{
+    font-size:40px;
+    margin:10px 0;
+}
+
+#desc{
+    text-transform: capitalize;
+    font-size:18px;
+}
